@@ -15,7 +15,12 @@ const App = () => {
   })
 
   return (
-      <div className="flex h-screen justify-center bg-gray-200 pt-16">
+    <>
+         <div className="flex flex-row justify-center items-center">
+                <h1 className="text-4xl font-bold text-gray-800 mb-1 mt-10">Outside Click</h1>
+         </div>
+
+        <div className="flex h-screen justify-center bg-gray-200 pt-16">
           <div className="relative">
               <img ref={imgRef} src={user} alt="user" className="h-40 w-40 object-cover border-4 border-gray-300 rounded-full cursor-pointer" onClick={() => setOpen(!open)}/>
               
@@ -30,6 +35,8 @@ const App = () => {
               )}
           </div>
       </div>
+    </>
+      
   );
 };
 
